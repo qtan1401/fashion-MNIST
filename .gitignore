@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data & Large Artifacts (keep reports/figures/ tracked for README visuals)
+data/*.csv
+data/*.npz
+data/*.gz
+models/*.keras
+models/*.h5
+
+# OS & Editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

@@ -1,0 +1,487 @@
+{
+  "seed": 42,
+  "total_runtime_seconds": 2407.18,
+  "eda": {
+    "profile": {
+      "n_train": 50000,
+      "n_val": 10000,
+      "n_test": 10000,
+      "feature_dim": 784,
+      "missing_values": 0,
+      "pixel_min": 0.0,
+      "pixel_max": 1.0,
+      "train_class_counts": {
+        "T-shirt/top": 5000,
+        "Trouser": 5000,
+        "Pullover": 5000,
+        "Dress": 5000,
+        "Coat": 5000,
+        "Sandal": 5000,
+        "Shirt": 5000,
+        "Sneaker": 5000,
+        "Bag": 5000,
+        "Ankle boot": 5000
+      },
+      "val_class_counts": {
+        "T-shirt/top": 1000,
+        "Trouser": 1000,
+        "Pullover": 1000,
+        "Dress": 1000,
+        "Coat": 1000,
+        "Sandal": 1000,
+        "Shirt": 1000,
+        "Sneaker": 1000,
+        "Bag": 1000,
+        "Ankle boot": 1000
+      },
+      "test_class_counts": {
+        "T-shirt/top": 1000,
+        "Trouser": 1000,
+        "Pullover": 1000,
+        "Dress": 1000,
+        "Coat": 1000,
+        "Sandal": 1000,
+        "Shirt": 1000,
+        "Sneaker": 1000,
+        "Bag": 1000,
+        "Ankle boot": 1000
+      },
+      "train_exact_duplicates": 0,
+      "train_test_exact_overlap": 0
+    },
+    "class_stats": [
+      {
+        "Class": "T-shirt/top",
+        "Count": 5000,
+        "Mean Intensity": 0.3254,
+        "Std Intensity": 0.351,
+        "Foreground Coverage": 0.5474,
+        "Intra-class Pixel Std": 0.2047
+      },
+      {
+        "Class": "Trouser",
+        "Count": 5000,
+        "Mean Intensity": 0.2231,
+        "Std Intensity": 0.3437,
+        "Foreground Coverage": 0.3385,
+        "Intra-class Pixel Std": 0.1432
+      },
+      {
+        "Class": "Pullover",
+        "Count": 5000,
+        "Mean Intensity": 0.3776,
+        "Std Intensity": 0.3592,
+        "Foreground Coverage": 0.6241,
+        "Intra-class Pixel Std": 0.223
+      },
+      {
+        "Class": "Dress",
+        "Count": 5000,
+        "Mean Intensity": 0.2594,
+        "Std Intensity": 0.3545,
+        "Foreground Coverage": 0.4027,
+        "Intra-class Pixel Std": 0.1723
+      },
+      {
+        "Class": "Coat",
+        "Count": 5000,
+        "Mean Intensity": 0.3847,
+        "Std Intensity": 0.376,
+        "Foreground Coverage": 0.5749,
+        "Intra-class Pixel Std": 0.2017
+      },
+      {
+        "Class": "Sandal",
+        "Count": 5000,
+        "Mean Intensity": 0.1361,
+        "Std Intensity": 0.2624,
+        "Foreground Coverage": 0.2666,
+        "Intra-class Pixel Std": 0.1905
+      },
+      {
+        "Class": "Shirt",
+        "Count": 5000,
+        "Mean Intensity": 0.3313,
+        "Std Intensity": 0.3389,
+        "Foreground Coverage": 0.5963,
+        "Intra-class Pixel Std": 0.2282
+      },
+      {
+        "Class": "Sneaker",
+        "Count": 5000,
+        "Mean Intensity": 0.1673,
+        "Std Intensity": 0.2943,
+        "Foreground Coverage": 0.3048,
+        "Intra-class Pixel Std": 0.1311
+      },
+      {
+        "Class": "Bag",
+        "Count": 5000,
+        "Mean Intensity": 0.3532,
+        "Std Intensity": 0.365,
+        "Foreground Coverage": 0.5462,
+        "Intra-class Pixel Std": 0.2659
+      },
+      {
+        "Class": "Ankle boot",
+        "Count": 5000,
+        "Mean Intensity": 0.301,
+        "Std Intensity": 0.3701,
+        "Foreground Coverage": 0.4448,
+        "Intra-class Pixel Std": 0.1931
+      }
+    ],
+    "top_similar_prototype_pairs": [
+      {
+        "class_a": "Coat",
+        "class_b": "Shirt",
+        "cosine_similarity": 0.9874
+      },
+      {
+        "class_a": "Pullover",
+        "class_b": "Coat",
+        "cosine_similarity": 0.9842
+      },
+      {
+        "class_a": "Pullover",
+        "class_b": "Shirt",
+        "cosine_similarity": 0.9832
+      },
+      {
+        "class_a": "T-shirt/top",
+        "class_b": "Shirt",
+        "cosine_similarity": 0.9487
+      },
+      {
+        "class_a": "Sandal",
+        "class_b": "Ankle boot",
+        "cosine_similarity": 0.9256
+      },
+      {
+        "class_a": "Trouser",
+        "class_b": "Dress",
+        "cosine_similarity": 0.9251
+      }
+    ],
+    "pca": {
+      "pc1_var_pct": 29.07,
+      "pc2_var_pct": 17.83,
+      "n_components_90": 80,
+      "n_components_95": 177
+    }
+  },
+  "optimizer_study": {
+    "epochs": 15,
+    "results": [
+      {
+        "Optimizer": "GD (full-batch)",
+        "Batch Size": 50000,
+        "Update Steps": 15,
+        "Train Accuracy": 0.6763,
+        "Val Accuracy": 0.6787,
+        "Best Val Accuracy": 0.6787,
+        "Final Val Loss": 1.0944,
+        "Train Time (s)": 16.55
+      },
+      {
+        "Optimizer": "Mini-batch SGD",
+        "Batch Size": 64,
+        "Update Steps": 11730,
+        "Train Accuracy": 0.876,
+        "Val Accuracy": 0.8613,
+        "Best Val Accuracy": 0.8613,
+        "Final Val Loss": 0.3925,
+        "Train Time (s)": 53.1
+      },
+      {
+        "Optimizer": "SGD + Momentum",
+        "Batch Size": 64,
+        "Update Steps": 11730,
+        "Train Accuracy": 0.9241,
+        "Val Accuracy": 0.8843,
+        "Best Val Accuracy": 0.8852,
+        "Final Val Loss": 0.3174,
+        "Train Time (s)": 64.53
+      },
+      {
+        "Optimizer": "RMSprop",
+        "Batch Size": 64,
+        "Update Steps": 11730,
+        "Train Accuracy": 0.9211,
+        "Val Accuracy": 0.8693,
+        "Best Val Accuracy": 0.8713,
+        "Final Val Loss": 0.4572,
+        "Train Time (s)": 74.07
+      },
+      {
+        "Optimizer": "Adam",
+        "Batch Size": 64,
+        "Update Steps": 11730,
+        "Train Accuracy": 0.9343,
+        "Val Accuracy": 0.8865,
+        "Best Val Accuracy": 0.889,
+        "Final Val Loss": 0.3513,
+        "Train Time (s)": 77.17
+      }
+    ]
+  },
+  "regularization_study": {
+    "train_samples": 3000,
+    "max_epochs": 60,
+    "results": [
+      {
+        "Configuration": "Baseline (No Reg)",
+        "Epochs Run": 60,
+        "Train Accuracy": 0.972,
+        "Val Accuracy": 0.827,
+        "Val Loss": 0.9538,
+        "Train-Val Gap": 0.145
+      },
+      {
+        "Configuration": "L2 (1e-3)",
+        "Epochs Run": 60,
+        "Train Accuracy": 0.9273,
+        "Val Accuracy": 0.8178,
+        "Val Loss": 0.8481,
+        "Train-Val Gap": 0.1095
+      },
+      {
+        "Configuration": "L1 (1e-4)",
+        "Epochs Run": 60,
+        "Train Accuracy": 0.9353,
+        "Val Accuracy": 0.8219,
+        "Val Loss": 0.9724,
+        "Train-Val Gap": 0.1134
+      },
+      {
+        "Configuration": "Dropout (0.5)",
+        "Epochs Run": 60,
+        "Train Accuracy": 0.9513,
+        "Val Accuracy": 0.8427,
+        "Val Loss": 0.5575,
+        "Train-Val Gap": 0.1086
+      },
+      {
+        "Configuration": "Early Stopping",
+        "Epochs Run": 22,
+        "Train Accuracy": 0.941,
+        "Val Accuracy": 0.8361,
+        "Val Loss": 0.5,
+        "Train-Val Gap": 0.1049
+      },
+      {
+        "Configuration": "Dropout + L2 + ES",
+        "Epochs Run": 49,
+        "Train Accuracy": 0.924,
+        "Val Accuracy": 0.8414,
+        "Val Loss": 0.6567,
+        "Train-Val Gap": 0.0826
+      }
+    ]
+  },
+  "model_benchmark": {
+    "models": [
+      {
+        "Model": "Softmax Linear",
+        "Parameters": 7850,
+        "Epochs Run": 20,
+        "Train Time (s)": 29.52,
+        "Train Accuracy": 0.8695,
+        "Val Accuracy": 0.8563,
+        "Test Accuracy": 0.8444,
+        "Macro F1": 0.8423,
+        "Weighted F1": 0.8423,
+        "Test Loss": 0.4438,
+        "ECE": 0.0087,
+        "Train-Test Gap": 0.0251
+      },
+      {
+        "Model": "Tuned MLP (BN+Drop)",
+        "Parameters": 236298,
+        "Epochs Run": 30,
+        "Train Time (s)": 122.03,
+        "Train Accuracy": 0.9532,
+        "Val Accuracy": 0.8998,
+        "Test Accuracy": 0.893,
+        "Macro F1": 0.8931,
+        "Weighted F1": 0.8931,
+        "Test Loss": 0.3096,
+        "ECE": 0.0331,
+        "Train-Test Gap": 0.0602
+      },
+      {
+        "Model": "2D CNN (BN+Drop)",
+        "Parameters": 468778,
+        "Epochs Run": 16,
+        "Train Time (s)": 1538.23,
+        "Train Accuracy": 0.9702,
+        "Val Accuracy": 0.9354,
+        "Test Accuracy": 0.935,
+        "Macro F1": 0.9352,
+        "Weighted F1": 0.9352,
+        "Test Loss": 0.1857,
+        "ECE": 0.0113,
+        "Train-Test Gap": 0.0352
+      }
+    ],
+    "best_model_name": "2D CNN (BN+Drop)",
+    "best_model_per_class": [
+      {
+        "Class": "T-shirt/top",
+        "Support": 1000,
+        "Correct": 868,
+        "Precision": 0.9023,
+        "Recall": 0.868,
+        "F1-Score": 0.8848,
+        "Most Confused With": "Shirt",
+        "Confusion Count": 99
+      },
+      {
+        "Class": "Trouser",
+        "Support": 1000,
+        "Correct": 990,
+        "Precision": 0.992,
+        "Recall": 0.99,
+        "F1-Score": 0.991,
+        "Most Confused With": "Dress",
+        "Confusion Count": 7
+      },
+      {
+        "Class": "Pullover",
+        "Support": 1000,
+        "Correct": 894,
+        "Precision": 0.916,
+        "Recall": 0.894,
+        "F1-Score": 0.9049,
+        "Most Confused With": "Shirt",
+        "Confusion Count": 52
+      },
+      {
+        "Class": "Dress",
+        "Support": 1000,
+        "Correct": 942,
+        "Precision": 0.9411,
+        "Recall": 0.942,
+        "F1-Score": 0.9415,
+        "Most Confused With": "Shirt",
+        "Confusion Count": 24
+      },
+      {
+        "Class": "Coat",
+        "Support": 1000,
+        "Correct": 912,
+        "Precision": 0.9003,
+        "Recall": 0.912,
+        "F1-Score": 0.9061,
+        "Most Confused With": "Shirt",
+        "Confusion Count": 53
+      },
+      {
+        "Class": "Sandal",
+        "Support": 1000,
+        "Correct": 984,
+        "Precision": 0.9939,
+        "Recall": 0.984,
+        "F1-Score": 0.9889,
+        "Most Confused With": "Sneaker",
+        "Confusion Count": 9
+      },
+      {
+        "Class": "Shirt",
+        "Support": 1000,
+        "Correct": 820,
+        "Precision": 0.7802,
+        "Recall": 0.82,
+        "F1-Score": 0.7996,
+        "Most Confused With": "T-shirt/top",
+        "Confusion Count": 71
+      },
+      {
+        "Class": "Sneaker",
+        "Support": 1000,
+        "Correct": 979,
+        "Precision": 0.9664,
+        "Recall": 0.979,
+        "F1-Score": 0.9727,
+        "Most Confused With": "Ankle boot",
+        "Confusion Count": 18
+      },
+      {
+        "Class": "Bag",
+        "Support": 1000,
+        "Correct": 988,
+        "Precision": 0.99,
+        "Recall": 0.988,
+        "F1-Score": 0.989,
+        "Most Confused With": "T-shirt/top",
+        "Confusion Count": 3
+      },
+      {
+        "Class": "Ankle boot",
+        "Support": 1000,
+        "Correct": 973,
+        "Precision": 0.9749,
+        "Recall": 0.973,
+        "F1-Score": 0.974,
+        "Most Confused With": "Sneaker",
+        "Confusion Count": 24
+      }
+    ],
+    "best_model_top_confused_pairs": [
+      {
+        "true_class": "T-shirt/top",
+        "pred_class": "Shirt",
+        "count": 99,
+        "rate_of_true_class": 0.099
+      },
+      {
+        "true_class": "Shirt",
+        "pred_class": "T-shirt/top",
+        "count": 71,
+        "rate_of_true_class": 0.071
+      },
+      {
+        "true_class": "Coat",
+        "pred_class": "Shirt",
+        "count": 53,
+        "rate_of_true_class": 0.053
+      },
+      {
+        "true_class": "Pullover",
+        "pred_class": "Shirt",
+        "count": 52,
+        "rate_of_true_class": 0.052
+      },
+      {
+        "true_class": "Shirt",
+        "pred_class": "Coat",
+        "count": 50,
+        "rate_of_true_class": 0.05
+      },
+      {
+        "true_class": "Shirt",
+        "pred_class": "Pullover",
+        "count": 35,
+        "rate_of_true_class": 0.035
+      },
+      {
+        "true_class": "Pullover",
+        "pred_class": "Coat",
+        "count": 32,
+        "rate_of_true_class": 0.032
+      },
+      {
+        "true_class": "Dress",
+        "pred_class": "Shirt",
+        "count": 24,
+        "rate_of_true_class": 0.024
+      }
+    ],
+    "best_model_calibration": {
+      "ece": 0.0113,
+      "mean_conf_correct": 0.9627,
+      "mean_conf_wrong": 0.7096,
+      "total_test_errors": 650
+    }
+  }
+}
